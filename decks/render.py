@@ -2,11 +2,15 @@
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-DECKS = ["investor", "business", "customer"]
+DECKS = ["investor", "business", "customer", "grant"]
 HERE = Path(__file__).parent
 
 with sync_playwright() as p:
-    browser = p.chromium.launch()
+    try:
+        browser = p.chromium.launch()
+    except Exception:
+        fallback = Path.home() / "Library/Caches/ms-playwright/chromium-1234/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing"
+        browser = p.chromium.launch(executable_path=str(fallback))
     page = browser.new_page()
     for name in DECKS:
         html_path = HERE / f"{name}.html"
