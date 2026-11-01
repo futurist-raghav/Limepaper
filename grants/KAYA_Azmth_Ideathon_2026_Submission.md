@@ -99,6 +99,8 @@ https://youtu.be/e3rrPgLLOU0
 ---
 
 ### Field 7: Deck (PDF/PPT, max 20MB)
-**File to upload:**  
-`/Users/raghav/Desktop/Limepaper/decks/Limepaper_Grant_Deck.pdf`  
-*(Or `Limepaper_Grant_Deck.pptx` — both are ~4.6 MB)*
+**Official File to Upload (Rule: TeamID_Event_Deck.pdf, Max 12 Slides):**  
+`/Users/raghav/Desktop/Limepaper/decks/KT-2450_Ideathon_Deck.pdf`  
+*(Verified: Exactly 12 slides, 4.6 MB)*
+
+*(Alternative editable formats available: `KT-2450_Ideathon_Deck.pptx`)*

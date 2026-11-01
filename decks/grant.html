@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Limepaper — Ideathon Grant Pitch Deck (₹1.5L Pilot & Testing)</title>
+<title>Limepaper — KT-2450_Ideathon_Deck</title>
 <style>
   @page { size: 13.333in 7.5in; margin: 0; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -23,53 +23,53 @@
     width: 1280px; height: 720px;
     page-break-after: always;
     position: relative;
-    padding: 56px 72px;
+    padding: 52px 68px;
     overflow: hidden;
     display: flex;
     flex-direction: column;
   }
   .slide:last-child { page-break-after: auto; }
-  .kicker { color: var(--rust); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: 14px; margin-bottom: 8px; }
-  h1 { font-size: 42px; font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; }
-  h2 { font-size: 32px; font-weight: 700; margin-bottom: 22px; letter-spacing: -0.01em; }
-  h3 { font-size: 19px; font-weight: 700; margin-bottom: 6px; }
-  p, li { font-size: 17px; line-height: 1.45; color: var(--ink); }
-  .sub { font-size: 18px; color: var(--slate); margin-top: 10px; max-width: 820px; }
-  .slide-num { position: absolute; bottom: 24px; right: 72px; font-size: 13px; color: var(--slate); }
-  .brand { position: absolute; bottom: 24px; left: 72px; font-size: 13px; color: var(--slate); font-weight: 600; letter-spacing: .04em; }
+  .kicker { color: var(--rust); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: 13px; margin-bottom: 6px; }
+  h1 { font-size: 40px; font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; }
+  h2 { font-size: 30px; font-weight: 700; margin-bottom: 18px; letter-spacing: -0.01em; }
+  h3 { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+  p, li { font-size: 16px; line-height: 1.45; color: var(--ink); }
+  .sub { font-size: 17px; color: var(--slate); margin-top: 8px; max-width: 820px; }
+  .slide-num { position: absolute; bottom: 22px; right: 68px; font-size: 12px; color: var(--slate); }
+  .brand { position: absolute; bottom: 22px; left: 68px; font-size: 12px; color: var(--slate); font-weight: 600; letter-spacing: .04em; }
   .content { flex: 1; display: flex; flex-direction: column; justify-content: center; }
-  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
-  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-  .card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 22px 24px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; }
   .card h3 { color: var(--rust); }
   ul { list-style: none; }
-  ul li { position: relative; padding-left: 20px; margin-bottom: 8px; }
+  ul li { position: relative; padding-left: 18px; margin-bottom: 6px; }
   ul li::before { content: "—"; position: absolute; left: 0; color: var(--rust); font-weight: 700; }
-  table { width: 100%; border-collapse: collapse; font-size: 16px; }
-  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); }
-  th { color: var(--slate); font-size: 13px; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; }
-  .pill { display: inline-block; background: var(--marble); color: var(--ink); font-size: 13px; font-weight: 700; padding: 5px 14px; border-radius: 999px; margin-right: 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+  th { color: var(--slate); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; }
+  .pill { display: inline-block; background: var(--marble); color: var(--ink); font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 999px; margin-right: 6px; }
   .pill-green { background: var(--green-bg); color: var(--green); }
   .pill-rust { background: #FDEEE9; color: var(--rust); }
   .title-slide { justify-content: center; align-items: flex-start; background: linear-gradient(135deg, #FAF7F2 60%, var(--marble) 100%); }
-  .title-slide h1 { font-size: 58px; }
-  .tag { font-size: 22px; color: var(--slate); margin-top: 16px; max-width: 780px; }
+  .title-slide h1 { font-size: 56px; }
+  .tag { font-size: 21px; color: var(--slate); margin-top: 14px; max-width: 780px; }
   .stat { text-align: center; }
-  .stat .num { font-size: 40px; font-weight: 800; color: var(--rust); line-height: 1; }
-  .stat .lbl { font-size: 14px; color: var(--slate); margin-top: 6px; }
-  .imgrow { display: flex; gap: 16px; }
-  .imgcard { flex: 1; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 12px; text-align: center; }
-  .imgcard img { width: 100%; height: 110px; object-fit: contain; }
-  .imgcard .cap { font-size: 13px; font-weight: 600; margin-top: 6px; color: var(--ink); }
+  .stat .num { font-size: 38px; font-weight: 800; color: var(--rust); line-height: 1; }
+  .stat .lbl { font-size: 13px; color: var(--slate); margin-top: 6px; }
+  .imgrow { display: flex; gap: 14px; }
+  .imgcard { flex: 1; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px; text-align: center; }
+  .imgcard img { width: 100%; height: 100px; object-fit: contain; }
+  .imgcard .cap { font-size: 12px; font-weight: 600; margin-top: 6px; color: var(--ink); }
   .warn { background: #FFF6EC; border: 1px solid #E9C9A0; border-radius: 10px; padding: 16px 20px; }
   .warn h3 { color: var(--rust); margin-bottom: 4px; }
   .highlight { background: #F4F8F4; border: 1px solid #C8E6C9; border-radius: 10px; padding: 16px 20px; }
   .highlight h3 { color: var(--green); margin-bottom: 4px; }
   .process { display: flex; align-items: center; justify-content: space-between; }
-  .pstep { flex: 1; text-align: center; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 14px 10px; }
-  .pstep .n { width: 38px; height: 38px; border-radius: 50%; background: var(--rust); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 0 auto 8px; font-size: 16px; }
-  .parrow { font-size: 22px; color: var(--marble-dark); padding: 0 4px; font-weight: bold; }
+  .pstep { flex: 1; text-align: center; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 12px 8px; }
+  .pstep .n { width: 34px; height: 34px; border-radius: 50%; background: var(--rust); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; margin: 0 auto 6px; font-size: 15px; }
+  .parrow { font-size: 20px; color: var(--marble-dark); padding: 0 4px; font-weight: bold; }
 </style>
 </head>
 <body>
@@ -79,65 +79,65 @@
   <div class="kicker">KAYA Ideathon 2026 • Student Innovation: Clean & Green Technology</div>
   <h1>Limepaper</h1>
   <p class="tag">Tree-free, water-free "stone paper" made by upcycling Rajasthan's marble slurry waste — a high-performance substrate for packaging, labels, and stationery.</p>
-  <div style="margin-top:32px; display:flex; gap:10px; flex-wrap:wrap;">
-    <span class="pill pill-rust">Grant Request: ₹1.5 Lakhs (₹1,50,000)</span>
-    <span class="pill pill-green">Phase: China Sample Import, Engineering Analysis & Market Testing</span>
-    <span class="pill">Final Goal: Domestic Factory Setup</span>
-    <span class="pill">Team ID: KT-2450</span>
+  <div style="margin-top:28px; display:flex; gap:10px; flex-wrap:wrap;">
+    <span class="pill pill-rust">Team ID: KT-2450</span>
+    <span class="pill pill-green">Event: Ideathon</span>
+    <span class="pill">Grant Request: ₹1.5 Lakhs (₹1,50,000)</span>
+    <span class="pill">Phase: China Sample Import, Engineering R&D & Market Testing</span>
   </div>
-  <div class="brand">LIMEPAPER • PARTICIPANT DECK</div>
-  <div class="slide-num">1</div>
+  <div class="brand">LIMEPAPER • KT-2450_IDEATHON_DECK</div>
+  <div class="slide-num">1 / 12</div>
 </section>
 
-<!-- 2: The Problem -->
+<!-- 2: Problem & Target Market -->
 <section class="slide">
-  <div class="kicker">The Problem</div>
+  <div class="kicker">The Problem & Target Market</div>
   <h2>Two massive crises that solve each other</h2>
   <div class="content grid2">
     <div class="card">
-      <h3>1. Environmental & Pulp Crisis</h3>
+      <h3>1. Environmental & Pulp Paper Crisis</h3>
       <ul>
-        <li><strong>Deforestation & Water:</strong> Conventional paper requires ~200 tonnes of water and ~2,900 kWh of energy per tonne, creating enormous ecological damage.</li>
-        <li><strong>Rising Raw Material Costs:</strong> Wood pulp prices have surged (~88% in recent cycles), squeezing margins for Indian packaging and printing converters.</li>
-        <li><strong>Regulatory Pressure:</strong> Single-use plastic bans (PWM Rules) and corporate ESG mandates are forcing brands to find viable alternatives.</li>
+        <li><strong>Ecological Destruction:</strong> Conventional paper requires ~200 tonnes of water and ~2,900 kWh of energy per tonne, alongside harsh chemical bleaching.</li>
+        <li><strong>Surging Raw Material Costs:</strong> Wood pulp prices have risen ~88% in recent cycles, severely squeezing packaging and printing converter margins.</li>
+        <li><strong>Regulatory Plastic Bans:</strong> Tightening Plastic Waste Management (PWM) rules and ESG mandates force brands away from single-use plastics.</li>
       </ul>
     </div>
     <div class="card">
       <h3>2. Rajasthan's Marble Slurry Disaster</h3>
       <ul>
-        <li><strong>Toxic Accumulation:</strong> Kishangarh's dumping yard receives a slurry truck every 10 minutes at peak — over 10 million tonnes dumped in Rajasthan.</li>
-        <li><strong>CPCB/NGT Flags:</strong> Ground water leaching, particulate air pollution, and fertile soil degradation have led to regulatory crackdowns.</li>
-        <li><strong>Free Offtake:</strong> Marble cutting units treat slurry as a disposal liability and actively seek industrial offtakers. Feedstock is abundant and virtually free.</li>
+        <li><strong>10M+ Tonnes Toxic Dump:</strong> Kishangarh dumping yards take a slurry truck every 10 minutes at peak, causing groundwater leaching and soil degradation flagged by CPCB/NGT.</li>
+        <li><strong>Target B2B Market:</strong> Packaging converters, e-commerce brands needing waterproof mailers, FMCG rigid box buyers, and industrial label manufacturers.</li>
+        <li><strong>Captive Free Feedstock:</strong> Marble cutting processors actively seek offtakers to clear their disposal liability, giving us free raw material.</li>
       </ul>
     </div>
   </div>
-  <div class="brand">LIMEPAPER • CLEAN & GREEN TECH</div>
-  <div class="slide-num">2</div>
+  <div class="brand">LIMEPAPER • KT-2450_IDEATHON_DECK</div>
+  <div class="slide-num">2 / 12</div>
 </section>
 
-<!-- 3: The Product & Tech -->
+<!-- 3: The Innovation & Tech -->
 <section class="slide">
   <div class="kicker">The Solution & Innovation</div>
   <h2>Mineral polymer composite: stone turned into paper</h2>
   <div class="content">
-    <p style="margin-bottom: 22px; font-size:18px;">Formulation: <strong>≈80% ground calcium carbonate (CaCO₃) from marble waste</strong> + <strong>≈18% recyclable HDPE resin</strong> + <strong>≈2% non-toxic additives</strong>. Extruded with zero water and zero tree pulp.</p>
-    <div class="process" style="margin-bottom:24px;">
-      <div class="pstep"><div class="n">1</div><p style="font-size:14px; font-weight:600;">Feedstock Prep</p><p style="font-size:12px; color:var(--slate);">Grind marble slurry to 6–10µm fine CaCO₃ powder</p></div>
+    <p style="margin-bottom: 18px; font-size:17px;">Formulation: <strong>≈80% ground calcium carbonate (CaCO₃) from marble waste</strong> + <strong>≈18% recyclable HDPE resin</strong> + <strong>≈2% non-toxic coupling agents</strong>. Extruded with zero water and zero tree pulp.</p>
+    <div class="process" style="margin-bottom:20px;">
+      <div class="pstep"><div class="n">1</div><p style="font-size:13px; font-weight:600;">Feedstock Prep</p><p style="font-size:11px; color:var(--slate);">Grind marble slurry to 6–10µm fine CaCO₃ powder</p></div>
       <div class="parrow">→</div>
-      <div class="pstep"><div class="n">2</div><p style="font-size:14px; font-weight:600;">Compounding</p><p style="font-size:12px; color:var(--slate);">Twin-screw compounding with HDPE at 160–180°C</p></div>
+      <div class="pstep"><div class="n">2</div><p style="font-size:13px; font-weight:600;">Compounding</p><p style="font-size:11px; color:var(--slate);">Twin-screw compounding with HDPE at 160–180°C</p></div>
       <div class="parrow">→</div>
-      <div class="pstep"><div class="n">3</div><p style="font-size:14px; font-weight:600;">Extrusion</p><p style="font-size:12px; color:var(--slate);">Blown/cast extrusion & calendering (100–400µm)</p></div>
+      <div class="pstep"><div class="n">3</div><p style="font-size:13px; font-weight:600;">Extrusion</p><p style="font-size:11px; color:var(--slate);">Blown/cast extrusion & calendering (100–400µm)</p></div>
       <div class="parrow">→</div>
-      <div class="pstep"><div class="n">4</div><p style="font-size:14px; font-weight:600;">Conversion</p><p style="font-size:12px; color:var(--slate);">Die-cut & print into cartons, bags, mailers & sheets</p></div>
+      <div class="pstep"><div class="n">4</div><p style="font-size:13px; font-weight:600;">Conversion</p><p style="font-size:11px; color:var(--slate);">Die-cut & print into cartons, bags, mailers & sheets</p></div>
     </div>
     <div class="grid3">
-      <div class="highlight"><h3>100% Water-Free</h3><p style="font-size:14px;">Zero industrial effluent (ETP) or water pollution during sheet manufacturing.</p></div>
-      <div class="highlight"><h3>100% Waterproof & Tear-Proof</h3><p style="font-size:14px;">Does not degrade in water or humidity; durable enough to replace plastic films.</p></div>
-      <div class="highlight"><h3>Fully Recyclable</h3><p style="font-size:14px;">Can be re-pelletized and extruded repeatedly under Category 2 (HDPE) recycling.</p></div>
+      <div class="highlight"><h3>100% Water-Free</h3><p style="font-size:13px;">Zero industrial effluent (ETP) or water pollution during sheet manufacturing.</p></div>
+      <div class="highlight"><h3>100% Waterproof & Tear-Proof</h3><p style="font-size:13px;">Does not degrade in water or humidity; durable enough to replace plastic films.</p></div>
+      <div class="highlight"><h3>Fully Recyclable</h3><p style="font-size:13px;">Can be re-pelletized and extruded repeatedly under Category 2 (HDPE) recycling.</p></div>
     </div>
   </div>
-  <div class="brand">LIMEPAPER • TECH SPEC</div>
-  <div class="slide-num">3</div>
+  <div class="brand">LIMEPAPER • KT-2450_IDEATHON_DECK</div>
+  <div class="slide-num">3 / 12</div>
 </section>
 
 <!-- 4: Hands-on Validation & The Research Gap -->
@@ -145,7 +145,7 @@
   <div class="kicker">Validation & The Research Gap</div>
   <h2>Hand-tested 300 GSM substrate; now testing converted products</h2>
   <div class="content">
-    <div class="imgrow" style="margin-bottom:18px;">
+    <div class="imgrow" style="margin-bottom:16px;">
       <div class="imgcard"><img src="../docs/images/skus/sheet-stock.png"><div class="cap">Hand-Tested 300 GSM Sheet</div></div>
       <div class="imgcard"><img src="../docs/images/skus/carton.png"><div class="cap">Target: Rigid & Mono Cartons</div></div>
       <div class="imgcard"><img src="../docs/images/skus/bag-carry-premium.png"><div class="cap">Target: Waterproof Carry Bags</div></div>
@@ -161,7 +161,7 @@
         </ul>
       </div>
       <div class="warn">
-        <h3 style="color:var(--rust);">The Next Step (Why We Need This Grant)</h3>
+        <h3 style="color:var(--rust);">The Research Gap (Why We Need This Grant)</h3>
         <ul>
           <li><strong>Converted Products Not Yet Tested:</strong> We have NOT yet manually tested finished products (cartons, mailers, bags) in Indian conditions.</li>
           <li><strong>Engineering & Market Validation:</strong> We must import finished product samples from these manufacturers, have our engineering department dissect conversion mechanics, and test them with real Indian buyers before setting up our factory.</li>
@@ -169,125 +169,80 @@
       </div>
     </div>
   </div>
-  <div class="brand">LIMEPAPER • VALIDATION & OBJECTIVE</div>
-  <div class="slide-num">4</div>
+  <div class="brand">LIMEPAPER • KT-2450_IDEATHON_DECK</div>
+  <div class="slide-num">4 / 12</div>
 </section>
 
-<!-- 5: The Grant Ask & Fund Utilization -->
+<!-- 5: Business Model & Dual Revenue Streams -->
 <section class="slide">
-  <div class="kicker">The Grant Ask — ₹1.5 Lakhs</div>
-  <h2>Import finished product samples, engineer conversion, test market</h2>
-  <div class="content">
-    <div class="grid3" style="margin-bottom:20px;">
-      <div class="card" style="border-top: 4px solid var(--rust);">
-        <div style="font-size:26px; font-weight:800; color:var(--rust); margin-bottom:4px;">₹85,000 (57%)</div>
-        <h3>1. Product & Sample Import</h3>
-        <ul>
-          <li>Import physical samples of finished stone paper products: rigid cartons, e-commerce courier mailers, carry bags, and rolls (120–350 GSM) from verified Chinese manufacturers.</li>
-          <li>Provides authentic, production-grade products for physical reverse-engineering and customer trials.</li>
-          <li>Covers sample procurement, international freight, customs & delivery.</li>
-        </ul>
-      </div>
-      <div class="card" style="border-top: 4px solid #D97706;">
-        <div style="font-size:26px; font-weight:800; color:#D97706; margin-bottom:4px;">₹40,000 (27%)</div>
-        <h3>2. Engineering R&D & Machinery Trials</h3>
-        <ul>
-          <li>Our engineering team will analyze the imported products to reverse-engineer exact manufacturing parameters.</li>
-          <li>Test die-cutting, scoring, creasing, and hot-melt/water-based glue bonding on Indian converting machinery.</li>
-          <li>Run live test prints on Indian offset, flexo, and screen printing machines to calibrate drying and ink adhesion.</li>
-        </ul>
-      </div>
-      <div class="card" style="border-top: 4px solid var(--green);">
-        <div style="font-size:26px; font-weight:800; color:var(--green); margin-bottom:4px;">₹25,000 (16%)</div>
-        <h3>3. B2B Market Testing & Pre-Orders</h3>
-        <ul>
-          <li>Distribute imported sample product kits to 25+ enterprise packaging buyers (FMCG, e-commerce, stationery).</li>
-          <li>Directly observe customer reception, touch-and-feel response, durability expectations, and willingness to pay.</li>
-          <li>Convert pilot satisfaction into binding Letters of Intent (LOIs) and advance pilot purchase orders.</li>
-        </ul>
-      </div>
+  <div class="kicker">Business Model</div>
+  <h2>Two complementary revenue channels from one production line</h2>
+  <div class="content grid2">
+    <div class="card" style="border-top: 4px solid var(--rust);">
+      <h3>Channel 1: Wholesale B2B Substrate (High Volume)</h3>
+      <p style="font-size:14px; color:var(--slate); margin-bottom:10px;">Selling bulk raw rolls and sheet stock to third-party converters and corrugators.</p>
+      <ul>
+        <li><strong>Target Customers:</strong> Commercial packaging converters, label printers, carton box makers, paper merchants.</li>
+        <li><strong>Unit Economics:</strong> Selling price ≈ <strong>₹50,000–70,000 / tonne</strong> vs production cost of ₹24k–32k/t.</li>
+        <li><strong>Gross Margin:</strong> <strong>~45–55%</strong>. Minimal finishing capex or labor required on our side.</li>
+        <li><strong>Role in Business:</strong> Rapid cash flow generation, volume absorption, and steady capacity utilization.</li>
+      </ul>
     </div>
-    <p class="sub">Total grant request: <strong>₹1,50,000</strong>. A lean, practical R&D budget that replaces capex guesswork with proven engineering and customer data.</p>
-  </div>
-  <div class="brand">LIMEPAPER • FUND UTILIZATION</div>
-  <div class="slide-num">5</div>
-</section>
-
-<!-- 6: The Research & Testing Strategy -->
-<section class="slide">
-  <div class="kicker">Execution Strategy</div>
-  <h2>Why import and test before setting up the factory?</h2>
-  <div class="content">
-    <div class="grid2" style="margin-bottom:20px;">
-      <div class="card">
-        <h3 style="color:#C62828;">Typical Risky Approach</h3>
-        <p style="font-size:15px; margin-bottom:12px; color:var(--slate);">Building a ₹1.5 Cr+ manufacturing plant before testing the market:</p>
-        <ul>
-          <li>High upfront capex on extrusion machinery before knowing exact customer GSM and surface coating preferences.</li>
-          <li>Risk of machine idling due to trial-and-error iterations on Indian printing presses and folding machines.</li>
-          <li>Vulnerability to unvalidated customer assumptions and pricing resistance.</li>
-        </ul>
-      </div>
-      <div class="highlight">
-        <h3 style="color:var(--green);">Limepaper's Empirical De-risked Method</h3>
-        <p style="font-size:15px; margin-bottom:12px; color:var(--slate);">Testing imported benchmark batches at scale with ₹1.5L grant:</p>
-        <ul>
-          <li><strong>Engineering Blueprint:</strong> Our technical team examines how China extrudes and converts these products, defining exact specs for domestic machinery.</li>
-          <li><strong>Real-World Market Validation:</strong> Put real products into buyers' hands to test customer acceptance, order volumes, and price tolerance.</li>
-          <li><strong>Pre-Sold Production:</strong> Convert pilot feedback directly into signed B2B LOIs — factory will open with immediate purchase orders on day one.</li>
-        </ul>
-      </div>
+    <div class="card" style="border-top: 4px solid var(--green);">
+      <h3>Channel 2: Converted Branded Packaging (High Margin)</h3>
+      <p style="font-size:14px; color:var(--slate); margin-bottom:10px;">Direct sale of finished converted goods under the Limepaper brand.</p>
+      <ul>
+        <li><strong>Product Portfolio:</strong> E-commerce courier mailers, premium rigid cartons, luxury waterproof carry bags, industrial tags, notebooks.</li>
+        <li><strong>Unit Economics:</strong> Realized revenue ≈ <strong>₹1,20,000–2,50,000 / tonne equivalent</strong>.</li>
+        <li><strong>Gross Margin:</strong> <strong>~65–75%</strong> by capturing downstream converting value.</li>
+        <li><strong>Role in Business:</strong> Builds defensible brand equity, high customer lock-in, and premium margin profile.</li>
+      </ul>
     </div>
-    <p class="sub">By using this grant to import, engineer, and test first, we eliminate 90% of industrial startup risk before committing to factory capex.</p>
   </div>
-  <div class="brand">LIMEPAPER • STRATEGIC APPROACH</div>
-  <div class="slide-num">6</div>
+  <div class="brand">LIMEPAPER • KT-2450_IDEATHON_DECK</div>
+  <div class="slide-num">5 / 12</div>
 </section>
 
-<!-- 7: Roadmap to Factory Setup -->
+<!-- 6: Revenue Path & Financial Milestones -->
 <section class="slide">
-  <div class="kicker">Implementation Roadmap</div>
-  <h2>From grant testing to domestic Rajasthan factory</h2>
+  <div class="kicker">Revenue Path & Financial Milestones</div>
+  <h2>Structured trajectory: from pilot validation to scale</h2>
   <div class="content">
     <table>
-      <tr><th style="width:140px;">Timeline</th><th style="width:260px;">Milestone</th><th>Key Activities & Deliverables</th></tr>
+      <tr><th>Phase</th><th>Capacity / Volume</th><th>Projected Annual Revenue</th><th>Key Operational Focus</th></tr>
       <tr>
-        <td><strong>Month 1 (Oct 2026)</strong></td>
-        <td><span class="pill pill-rust">Sample Product Import</span></td>
-        <td>Order and receive finished product samples (cartons, mailers, bags) and multi-GSM stone paper rolls from verified Chinese manufacturers.</td>
+        <td><strong>Phase 1: Pilot & Validation (Months 1–3)</strong></td>
+        <td>Grant-funded test batches</td>
+        <td><span class="pill pill-rust">Pipeline: ₹15L–25L LOIs</span></td>
+        <td>Import product samples & rolls from China; engineering conversion tests; sign 3–5 commercial B2B Letters of Intent (LOIs).</td>
       </tr>
       <tr>
-        <td><strong>Month 2 (Nov 2026)</strong></td>
-        <td><span class="pill pill-green">Engineering Analysis & Trials</span></td>
-        <td>Engineering department analyzes product mechanics; conducts die-cutting, scoring, gluing, and print runs on Indian machinery.</td>
+        <td><strong>Phase 2: Stage 1 Starter Factory (Year 1)</strong></td>
+        <td>1.5 TPD (~450 tonnes / year)</td>
+        <td><strong>₹2.9 – ₹3.2 Crores</strong><br><span style="font-size:12px; color:var(--green);">EBITDA Margin: ~28–32%</span></td>
+        <td>Commission initial extrusion + converting line in Kishangarh; fulfill pre-sold B2B supply contracts; breakeven within 8 months.</td>
       </tr>
       <tr>
-        <td><strong>Month 3 (Dec 2026)</strong></td>
-        <td><span class="pill">B2B Market Testing & LOIs</span></td>
-        <td>Distribute sample kits to 25+ packaging procurement heads; test pricing and demand; secure 3–5 commercial LOIs / pilot POs.</td>
-      </tr>
-      <tr>
-        <td><strong>Months 4–6 (Q1 2027)</strong></td>
-        <td><span class="pill">Domestic Factory Siting & Setup</span></td>
-        <td>Calibrate domestic extrusion line specs tailored to local Kishangarh marble slurry; lease industrial site; install initial compounding & extrusion line.</td>
-      </tr>
-      <tr>
-        <td><strong>Month 7+ (Q2 2027)</strong></td>
-        <td><span class="pill pill-green">Commercial Production</span></td>
-        <td>Begin commercial extrusion and converting of stone paper, fulfilling pre-sold B2B supply contracts using 100% Rajasthan marble slurry waste.</td>
+        <td><strong>Phase 3: Stage 2 Scaled Plant (Year 2–3)</strong></td>
+        <td>5 TPD (~1,500 tonnes / year)</td>
+        <td><strong>₹10.0 – ₹12.5 Crores</strong><br><span style="font-size:12px; color:var(--green);">EBITDA Margin: ~35%</span></td>
+        <td>Scale to turnkey 5 TPD plant; integrate in-house micronizing; expand national distribution across FMCG packaging and industrial labels.</td>
       </tr>
     </table>
+    <div class="highlight" style="margin-top:16px;">
+      <p style="font-size:15px;"><strong>Financial Discipline:</strong> We do not scale machinery capex until Phase 1 test results and commercial pre-orders are locked in, ensuring self-sustaining unit profitability from day one.</p>
+    </div>
   </div>
-  <div class="brand">LIMEPAPER • ROADMAP</div>
-  <div class="slide-num">7</div>
+  <div class="brand">LIMEPAPER • KT-2450_IDEATHON_DECK</div>
+  <div class="slide-num">6 / 12</div>
 </section>
 
-<!-- 8: Unit Economics & Feasibility -->
+<!-- 7: Unit Economics vs Wood Pulp -->
 <section class="slide">
   <div class="kicker">Unit Economics</div>
-  <h2>40–50% cheaper materials than wood-pulp paper</h2>
+  <h2>40–50% cheaper materials than conventional wood-pulp paper</h2>
   <div class="content">
-    <table style="margin-bottom:20px;">
+    <table style="margin-bottom:16px;">
       <tr><th>Cost Element (per tonne output)</th><th>Conventional Wood-Pulp Paper</th><th>Limepaper Stone Paper</th></tr>
       <tr><td>Primary Raw Material</td><td>₹32,000–60,000 (Virgin pulp)</td><td><strong>₹1,400–3,800</strong> (Rajasthan marble slurry)</td></tr>
       <tr><td>Polymer / Resin Binder</td><td>Negligible (chemical additives)</td><td>₹16,900–21,800 (HDPE polymer)</td></tr>
@@ -296,19 +251,19 @@
       <tr><td><strong>Total Material + Energy Cost</strong></td><td><strong>≈ ₹42,000–73,000+ / t</strong></td><td><strong>≈ ₹24,000–32,000 / t</strong></td></tr>
     </table>
     <div class="highlight">
-      <p style="font-size:16px;"><strong>Key Economic Takeaway:</strong> Even with HDPE resin as the primary cost line, Limepaper delivers a 35–45% material cost advantage over wood-pulp paper while eliminating water liabilities and utilizing free local slurry.</p>
+      <p style="font-size:15px;"><strong>Key Economic Takeaway:</strong> Even with HDPE resin as the primary cost line, Limepaper delivers a 35–45% material cost advantage over wood-pulp paper while eliminating water liabilities and utilizing free local slurry.</p>
     </div>
   </div>
-  <div class="brand">LIMEPAPER • ECONOMICS</div>
-  <div class="slide-num">8</div>
+  <div class="brand">LIMEPAPER • KT-2450_IDEATHON_DECK</div>
+  <div class="slide-num">7 / 12</div>
 </section>
 
-<!-- 9: Market Opportunity -->
+<!-- 8: Market Opportunity & White Space -->
 <section class="slide">
   <div class="kicker">Market Opportunity</div>
   <h2>Surging demand with an open domestic market</h2>
   <div class="content">
-    <div class="grid3" style="margin-bottom:24px;">
+    <div class="grid3" style="margin-bottom:20px;">
       <div class="stat">
         <div class="num">$122.9M</div>
         <div class="lbl">India Stone Paper Market by 2033 (8.8% CAGR — fastest in APAC)</div>
@@ -326,42 +281,113 @@
       <div class="card">
         <h3>Primary Target Segments</h3>
         <ul>
-          <li><strong>E-Commerce & Courier Packaging:</strong> Water-resistant, tear-proof mailers and protective outer boxes.</li>
-          <li><strong>Industrial Labels & Tags:</strong> Weather-proof outdoor and logistics tagging (7.6% CAGR segment).</li>
-          <li><strong>FMCG & Rigid Boxes:</strong> Premium packaging for cosmetics, confectionery, and electronics.</li>
+          <li><strong>E-Commerce Packaging:</strong> Water-resistant, tear-proof mailers replacing plastic poly-mailers.</li>
+          <li><strong>Industrial Weatherproof Labels:</strong> High-margin logistics & outdoor tags (7.6% CAGR segment).</li>
+          <li><strong>FMCG & Rigid Cartons:</strong> Premium sustainable packaging for cosmetics, sweets & electronics.</li>
         </ul>
       </div>
       <div class="card">
         <h3>Competitive Landscape</h3>
         <ul>
           <li>Only one historical Indian branded player (Ston2pack) — dormant since 2022–23.</li>
-          <li>Current Indian users rely on expensive, unoptimized imports without local technical support.</li>
-          <li>Limepaper will be the first vertically integrated manufacturer situated at the Rajasthan mine mouth.</li>
+          <li>Current Indian buyers rely on expensive overseas imports without domestic technical support.</li>
+          <li>Limepaper is the first vertically integrated manufacturer situated at the Rajasthan quarry mouth.</li>
         </ul>
       </div>
     </div>
   </div>
-  <div class="brand">LIMEPAPER • MARKET ANALYSIS</div>
-  <div class="slide-num">9</div>
+  <div class="brand">LIMEPAPER • KT-2450_IDEATHON_DECK</div>
+  <div class="slide-num">8 / 12</div>
 </section>
 
-<!-- 10: Team -->
+<!-- 9: The Grant Ask & Utilization -->
+<section class="slide">
+  <div class="kicker">The Grant Ask — ₹1.5 Lakhs</div>
+  <h2>Import finished product samples, engineer conversion, test market</h2>
+  <div class="content">
+    <div class="grid3" style="margin-bottom:18px;">
+      <div class="card" style="border-top: 4px solid var(--rust);">
+        <div style="font-size:24px; font-weight:800; color:var(--rust); margin-bottom:4px;">₹85,000 (57%)</div>
+        <h3>1. Product & Sample Import</h3>
+        <ul>
+          <li>Import physical samples of finished stone paper products: rigid cartons, courier mailers, carry bags, and rolls (120–350 GSM) from verified Chinese manufacturers.</li>
+          <li>Provides production-grade products for engineering reverse-engineering and customer trials.</li>
+          <li>Covers sample procurement, freight, customs clearance, and delivery.</li>
+        </ul>
+      </div>
+      <div class="card" style="border-top: 4px solid #D97706;">
+        <div style="font-size:24px; font-weight:800; color:#D97706; margin-bottom:4px;">₹40,000 (27%)</div>
+        <h3>2. Engineering R&D & Machinery Trials</h3>
+        <ul>
+          <li>Our engineering team will analyze the imported products to reverse-engineer exact manufacturing parameters.</li>
+          <li>Test die-cutting, scoring, creasing, and glue bonding on Indian converting machinery.</li>
+          <li>Run live test prints on Indian offset, flexo, and screen printing machines to calibrate drying and ink adhesion.</li>
+        </ul>
+      </div>
+      <div class="card" style="border-top: 4px solid var(--green);">
+        <div style="font-size:24px; font-weight:800; color:var(--green); margin-bottom:4px;">₹25,000 (16%)</div>
+        <h3>3. B2B Market Testing & Pre-Orders</h3>
+        <ul>
+          <li>Distribute imported sample product kits to 25+ enterprise packaging buyers (FMCG, e-commerce, stationery).</li>
+          <li>Directly observe customer reception, touch-and-feel response, durability expectations, and price tolerance.</li>
+          <li>Convert pilot satisfaction into binding Letters of Intent (LOIs) and advance pilot purchase orders.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="sub">Total grant request: <strong>₹1,50,000</strong>. A lean, practical R&D budget that replaces capex guesswork with proven engineering and customer data.</p>
+  </div>
+  <div class="brand">LIMEPAPER • KT-2450_IDEATHON_DECK</div>
+  <div class="slide-num">9 / 12</div>
+</section>
+
+<!-- 10: Execution Strategy -->
+<section class="slide">
+  <div class="kicker">Execution Strategy</div>
+  <h2>Why import and test before setting up the factory?</h2>
+  <div class="content">
+    <div class="grid2" style="margin-bottom:18px;">
+      <div class="card">
+        <h3 style="color:#C62828;">Typical Risky Approach</h3>
+        <p style="font-size:14px; margin-bottom:10px; color:var(--slate);">Building a ₹1.5 Cr+ manufacturing plant before testing the market:</p>
+        <ul>
+          <li>High upfront capex on machinery before knowing exact customer GSM and coating preferences.</li>
+          <li>Risk of machine idling due to trial-and-error iterations on Indian printing presses and folding machines.</li>
+          <li>Vulnerability to unvalidated customer assumptions and pricing resistance.</li>
+        </ul>
+      </div>
+      <div class="highlight">
+        <h3 style="color:var(--green);">Limepaper's Empirical De-risked Method</h3>
+        <p style="font-size:14px; margin-bottom:10px; color:var(--slate);">Testing imported benchmark batches at scale with ₹1.5L grant:</p>
+        <ul>
+          <li><strong>Engineering Blueprint:</strong> Our technical team examines how China extrudes and converts these products, defining exact specs for domestic machinery.</li>
+          <li><strong>Real-World Market Validation:</strong> Put real products into buyers' hands to test customer acceptance, order volumes, and price tolerance.</li>
+          <li><strong>Pre-Sold Production:</strong> Convert pilot feedback directly into signed B2B LOIs — factory opens with immediate purchase orders on day one.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="sub">By using this grant to import, engineer, and test first, we eliminate 90% of industrial startup risk before committing to factory capex.</p>
+  </div>
+  <div class="brand">LIMEPAPER • KT-2450_IDEATHON_DECK</div>
+  <div class="slide-num">10 / 12</div>
+</section>
+
+<!-- 11: Team -->
 <section class="slide">
   <div class="kicker">The Founding Team</div>
   <h2>Lean execution backed by manufacturing mentorship</h2>
   <div class="content grid3">
     <div class="card">
       <h3>Raghav Agarwal</h3>
-      <p style="font-size:14px; color:var(--rust); font-weight:700; margin-bottom:8px;">Co-Founder — Product & Strategy</p>
+      <p style="font-size:13px; color:var(--rust); font-weight:700; margin-bottom:6px;">Co-Founder — Product & Strategy</p>
       <ul>
         <li>Drives product design, China manufacturer diligence, and B2B corporate outreach.</li>
-        <li>Led the technical research on marble slurry compounding and China supply-chain mapping.</li>
+        <li>Led technical research on marble slurry compounding and China supply-chain mapping.</li>
         <li>Full-time committed to building Limepaper into India's leading stone paper brand.</li>
       </ul>
     </div>
     <div class="card">
       <h3>Navya Mathur</h3>
-      <p style="font-size:14px; color:var(--rust); font-weight:700; margin-bottom:8px;">Co-Founder — Brand & Market Research</p>
+      <p style="font-size:13px; color:var(--rust); font-weight:700; margin-bottom:6px;">Co-Founder — Brand & Market Research</p>
       <ul>
         <li>Manages customer feedback protocols, brand positioning, and ESG compliance.</li>
         <li>Overseeing pilot sampling distribution to enterprise procurement teams.</li>
@@ -370,7 +396,7 @@
     </div>
     <div class="card">
       <h3>Sanjay Agarwal</h3>
-      <p style="font-size:14px; color:var(--rust); font-weight:700; margin-bottom:8px;">Operations Mentor — Packaging Veteran</p>
+      <p style="font-size:13px; color:var(--rust); font-weight:700; margin-bottom:6px;">Co-Founder & Operations Mentor</p>
       <ul>
         <li>~4 years of direct, hands-on packaging and corrugated carton factory floor experience (2022–present).</li>
         <li>Brings established vendor relationships, machine operator oversight, and factory floor discipline.</li>
@@ -378,15 +404,15 @@
       </ul>
     </div>
   </div>
-  <div class="brand">LIMEPAPER • TEAM</div>
-  <div class="slide-num">10</div>
+  <div class="brand">LIMEPAPER • KT-2450_IDEATHON_DECK</div>
+  <div class="slide-num">11 / 12</div>
 </section>
 
-<!-- 11: The Ask / Conclusion -->
+<!-- 12: The Ask / Conclusion -->
 <section class="slide title-slide">
   <div class="kicker">Catalyzing Clean-Tech Innovation</div>
-  <h1 style="font-size:46px;">Why the ₹1.5L Ideathon Grant Matters</h1>
-  <div class="content" style="margin-top:20px;">
+  <h1 style="font-size:42px;">Empowering Circular Packaging with ₹1.5L</h1>
+  <div class="content" style="margin-top:16px;">
     <div class="grid2">
       <div class="card">
         <h3>Immediate Impact of This Grant</h3>
@@ -405,13 +431,13 @@
         </ul>
       </div>
     </div>
-    <div style="margin-top:28px; display:flex; gap:16px; align-items:center;">
-      <span class="pill pill-rust" style="font-size:16px; padding:8px 20px;">Grant Requested: ₹1,50,000</span>
-      <span style="font-size:16px; color:var(--slate);">Contact: <strong>raghav@limepaper.in</strong> | Pushkar & Kishangarh, Rajasthan</span>
+    <div style="margin-top:24px; display:flex; gap:16px; align-items:center;">
+      <span class="pill pill-rust" style="font-size:15px; padding:7px 18px;">Grant Requested: ₹1,50,000</span>
+      <span style="font-size:15px; color:var(--slate);">Contact: <strong>raghav@limepaper.in</strong> | Pushkar & Kishangarh, Rajasthan</span>
     </div>
   </div>
-  <div class="brand">LIMEPAPER • TEAM ID: KT-2450</div>
-  <div class="slide-num">11</div>
+  <div class="brand">LIMEPAPER • KT-2450_IDEATHON_DECK</div>
+  <div class="slide-num">12 / 12</div>
 </section>
 
 </body>

@@ -15,12 +15,23 @@ with sync_playwright() as p:
     for name in DECKS:
         html_path = HERE / f"{name}.html"
         page.goto(html_path.resolve().as_uri())
+        pdf_path = HERE / f"Limepaper_{name.capitalize()}_Deck.pdf"
         page.pdf(
-            path=str(HERE / f"Limepaper_{name.capitalize()}_Deck.pdf"),
+            path=str(pdf_path),
             width="13.333in",
             height="7.5in",
             print_background=True,
             margin={"top": "0", "bottom": "0", "left": "0", "right": "0"},
         )
+        if name == "grant":
+            official_path = HERE / "KT-2450_Ideathon_Deck.pdf"
+            page.pdf(
+                path=str(official_path),
+                width="13.333in",
+                height="7.5in",
+                print_background=True,
+                margin={"top": "0", "bottom": "0", "left": "0", "right": "0"},
+            )
+            print(f"rendered KT-2450_Ideathon_Deck.pdf")
         print(f"rendered {name}")
     browser.close()
